@@ -1,0 +1,27 @@
+{
+  "id": "modo-vcard",
+  "name": "Modo VCard",
+  "version": "1.0.0",
+  "author": "multicolor-rgb",
+  "author_url": "https://ko-fi.com/multicolorplugins",
+  "plugin_url": "https://github.com/ModoCMS-Plugins/plugin-modo-vcard",
+  "donate_url": "https://ko-fi.com/multicolorplugins",
+  "entry": "modo-vcard.php",
+  "license": "MIT",
+  "description": "Cyfrowe wizytówki z pobieraniem pliku vCard, danymi kontaktowymi i linkami społecznościowymi.",
+  "description_en": "Digital business cards with vCard download, contact details and social links.",
+  "languages": ["pl", "en"],
+  "tags": ["vcard", "business-card", "contacts", "profile"],
+  "credits": [
+    {
+      "name": "VCard Pro",
+      "author": "risingisland",
+      "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-VCardPro",
+      "note": "Functional inspiration only; independent implementation for Modo CMS."
+    }
+  ],
+  "requires": {
+    "php": ">=8.0",
+    "modo": ">=3.0"
+  }
+}

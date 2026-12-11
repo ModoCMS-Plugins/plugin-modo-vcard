@@ -1,0 +1,155 @@
+.modo-vcard {
+    --mv-card-border: rgba(15, 23, 42, .14);
+    --mv-card-muted: #64748b;
+    --mv-card-accent: #2563eb;
+    max-width: 34rem;
+    margin: 0 auto 1.5rem;
+    padding: 1.4rem;
+    border: 1px solid var(--mv-card-border);
+    border-radius: 18px;
+    background: rgba(148, 163, 184, .06);
+    color: inherit;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, .08);
+}
+
+.modo-vcard__head {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: .9rem;
+}
+
+.modo-vcard__avatar {
+    width: 5rem;
+    height: 5rem;
+    flex: 0 0 5rem;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--mv-card-border);
+}
+
+.modo-vcard__identity {
+    min-width: 0;
+}
+
+.modo-vcard__name {
+    margin: 0;
+    font-size: 1.35rem;
+    line-height: 1.2;
+}
+
+.modo-vcard__title,
+.modo-vcard__company {
+    margin: .15rem 0 0;
+    color: var(--mv-card-muted);
+    font-size: .92rem;
+    line-height: 1.4;
+}
+
+.modo-vcard__bio {
+    margin: 0 0 1rem;
+    line-height: 1.6;
+    font-size: .95rem;
+}
+
+.modo-vcard__contact {
+    display: grid;
+    gap: .4rem;
+    margin: 0 0 1rem;
+}
+
+.modo-vcard__row {
+    display: grid;
+    grid-template-columns: 6.5rem minmax(0, 1fr);
+    gap: .6rem;
+    align-items: baseline;
+    padding: .35rem 0;
+    border-bottom: 1px solid var(--mv-card-border);
+    font-size: .92rem;
+}
+
+.modo-vcard__row:last-child {
+    border-bottom: none;
+}
+
+.modo-vcard__label {
+    color: var(--mv-card-muted);
+    font-size: .78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+}
+
+.modo-vcard__value {
+    color: inherit;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+a.modo-vcard__value:hover,
+a.modo-vcard__value:focus-visible {
+    color: var(--mv-card-accent);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.modo-vcard__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+    margin: 0 0 1rem;
+}
+
+.modo-vcard__link {
+    display: inline-block;
+    padding: .3rem .65rem;
+    border: 1px solid var(--mv-card-border);
+    border-radius: 999px;
+    color: inherit;
+    text-decoration: none;
+    font-size: .82rem;
+}
+
+.modo-vcard__link:hover,
+.modo-vcard__link:focus-visible {
+    border-color: var(--mv-card-accent);
+    color: var(--mv-card-accent);
+}
+
+.modo-vcard__download {
+    display: inline-block;
+    padding: .65rem 1.1rem;
+    border-radius: 10px;
+    background: var(--mv-card-accent);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: .92rem;
+}
+
+.modo-vcard__download:hover,
+.modo-vcard__download:focus-visible {
+    filter: brightness(1.08);
+}
+
+@media (max-width: 520px) {
+    .modo-vcard {
+        padding: 1.1rem;
+        border-radius: 14px;
+    }
+
+    .modo-vcard__head {
+        align-items: flex-start;
+    }
+
+    .modo-vcard__avatar {
+        width: 4rem;
+        height: 4rem;
+        flex-basis: 4rem;
+    }
+
+    .modo-vcard__row {
+        grid-template-columns: 1fr;
+        gap: .15rem;
+    }
+}
